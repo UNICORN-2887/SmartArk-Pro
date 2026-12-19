@@ -56,13 +56,29 @@
 
 我们团队中有"粥批""原批""崩批"——沉迷于一个个充满遗憾世界中的玩家。
 
+<div align="center">
+<img src="images/slide_03.jpg" width="600" alt="如果TA能活下来">
+</div>
+
 > **如果 TA 能活下来，如果 TA 能离开那个世界，来到我们身边，该多好。**
 
+<div align="center">
+<img src="images/slide_04.jpg" width="600" alt="立牌角色">
+</div>
+
 > **"如果立牌里的角色能活过来跟我对话，那该有多酷！"**
+
+<div align="center">
+<img src="images/slide_05.jpg" width="600" alt="泛二次元市场">
+</div>
 
 中国泛二次元用户 **5 亿**，核心消费群体 **1.2 亿**。但立牌、徽章、手机壳都是静态的。
 
 于是我们决定做一款**能对话、能看见、甚至触摸到你的通行证**。经过数个月的迭代，从一张只能播放图片的显示屏，变成了一台具有具身前景的随身终端。
+
+<div align="center">
+<img src="images/slide_10.jpg" width="600" alt="让文创拥有身体">
+</div>
 
 ---
 
