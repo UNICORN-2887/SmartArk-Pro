@@ -1,4 +1,4 @@
-# 🛶 数智方舟 SmartArk Pro
+# 🛶 数智方舟 ARKITECA
 
 <div align="center">
 
